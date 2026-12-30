@@ -4,9 +4,7 @@ This project brings **Pure Data (Pd)** to Raspberry Pi Pico boards, providing an
 
 Hardware is configured through a simple JSON file, where you define pins, peripherals, and board features. The Python-based build system combines **CMake**, **hvcc** compiler, and **picotool** to automate the entire workflow — from patch conversion and code generation to firmware compilation and flashing the board.
 
-This started as a hobby project to learn Pure Data and the Raspberry Pi Pico C/C++ SDK. While AI code assistance is used, significant time is spent on manual hardware testing.
-
-With the core system in place, future development is focused on optimisation, expanding features, and supporting additional hardware. 
+While AI code assistance is used, significant time is spent on manual hardware testing. With the core system in place, future development is focused on optimisation, expanding features, and supporting additional hardware. 
 
 Contributions, ideas, and feedback are welcome! Feel free to open an issue or start a discussion.
 
